@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+        img{
+            transition: transform 0.3s ease-in-out;
+        }
+    </STYLE>
+</head>
+<body>
+    <button onclick="rollDice()" style="font-size: 20px; padding: 10px;">Roll Dice</button>
+    <h2 id="res" ></h2>
+    <script>
+        setTimeout(function rollDice() {
+           
+            const dice = Math.floor(Math.random() * 6) + 1;
+            const diceElement = document.getElementById("res").innerHTML = "<img src='C:\\Users\\lasya\\OneDrive\\Desktop\\ccc\\images\\" + dice + ".png' alt='dice' width='200px' height='200px'>";
+          
+        }, 1000);
+    </script>
+</body>
+</html>

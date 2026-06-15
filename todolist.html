@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>To Do List</h2>
+    <input type="text" id="task" placeholder="Enter a task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="result"></ul>
+    <script>
+        function addTask(){
+            const task = document.getElementById("task").value;
+            if(task){
+                document.getElementById("result").innerHTML += "<label><input type=\"checkbox\"> " + task + "<br></label>";
+                document.getElementById("task").value = "";
+            }
+        }
+    </script>
+    
+</body>
+</html>
